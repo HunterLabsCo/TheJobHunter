@@ -1,0 +1,64 @@
+# Job bot configuration — plain-English settings, editable without coding.
+candidate:
+  name: "Mark A. Bobbi II"
+  email: "mbobbi92@gmail.com"
+  location: "Prospect, CT 06712"
+  timezone: "America/New_York"
+  # Real skills/experience that widen matches (self-taught / on-the-job — NOT job titles).
+  extra_skills:
+    - "Self-taught software automation and AI-assisted app development (building automation bots, trading tools)"
+    - "Prompt engineering and AI workflow tools"
+    - "Spreadsheet and workflow automation (Excel, Google Sheets)"
+    - "EMR/EHR troubleshooting and end-user support (Epic, Nextech, Aptos, Care360 Quanum, LabDaq, SunQuest, CoPath, LabCorp Link)"
+    - "Microsoft Office and Google Workspace power user"
+    - "Data quality, QA, and error detection"
+    - "HIPAA and patient confidentiality"
+
+filters:
+  remote_only: true
+  us_eligible_only: true
+  full_time_only: false          # part-time & contract allowed (flexibility priority)
+  min_hourly_pay: 18
+  show_unlisted_pay: true
+  exclude_keywords:
+    - "commission"
+    - "commission-only"
+    - "sales representative"
+    - "sales associate"
+    - "sales agent"
+    - "account executive"
+    - "business development"
+    - "outbound sales"
+    - "cold call"
+    - "cold calling"
+    - "telemarketing"
+    - "door to door"
+    - "mlm"
+    - "multi-level"
+    - "pay to start"
+    - "night shift"
+    - "overnight"
+    - "3rd shift"
+    - "third shift"
+    - "rotating shift"
+    - "on-site"
+    - "onsite"
+    - "hybrid"
+
+matching:
+  target_roles:
+    - "Remote Medical Records / Health Information Specialist"
+    - "Remote Medical Data Entry / Data Entry Specialist"
+    - "Medical Billing / Coding Support (remote)"
+    - "Insurance Verification / Prior Authorization (remote, non-sales)"
+    - "Clinical Data Abstractor / Chart Review (remote)"
+    - "Remote Medical Scribe"
+    - "AI Data Annotation / Model Training / Response Evaluation (entry-level, flexible/gig)"
+    - "Remote IT Help Desk / Technical Support (entry-level)"
+    - "EHR / Application Support Specialist (remote)"
+    - "Remote Administrative / Virtual Assistant (data-focused)"
+  min_fit_score: 0.6          # 0.0-1.0; only jobs at/above this are sent to me
+
+apply:
+  max_applies_per_day: 10
+  from_email: "mbobbi92@gmail.com"
